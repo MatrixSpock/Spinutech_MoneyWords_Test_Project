@@ -1,0 +1,173 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\PC User\\source\\repos\\MoneyWords\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{FD5282C2-928D-412E-A937-C8AC510ADEEA}|MoneyWords.Web\\MoneyWords.Web.csproj|c:\\users\\pc user\\source\\repos\\moneywords\\moneywords.web\\views\\home\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{FD5282C2-928D-412E-A937-C8AC510ADEEA}|MoneyWords.Web\\MoneyWords.Web.csproj|solutionrelative:moneywords.web\\views\\home\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FD5282C2-928D-412E-A937-C8AC510ADEEA}|MoneyWords.Web\\MoneyWords.Web.csproj|c:\\users\\pc user\\source\\repos\\moneywords\\moneywords.web\\views\\_viewimports.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{FD5282C2-928D-412E-A937-C8AC510ADEEA}|MoneyWords.Web\\MoneyWords.Web.csproj|solutionrelative:moneywords.web\\views\\_viewimports.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FD5282C2-928D-412E-A937-C8AC510ADEEA}|MoneyWords.Web\\MoneyWords.Web.csproj|c:\\users\\pc user\\source\\repos\\moneywords\\moneywords.web\\controllers\\homecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{FD5282C2-928D-412E-A937-C8AC510ADEEA}|MoneyWords.Web\\MoneyWords.Web.csproj|solutionrelative:moneywords.web\\controllers\\homecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FD5282C2-928D-412E-A937-C8AC510ADEEA}|MoneyWords.Web\\MoneyWords.Web.csproj|c:\\users\\pc user\\source\\repos\\moneywords\\moneywords.web\\models\\amountviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{FD5282C2-928D-412E-A937-C8AC510ADEEA}|MoneyWords.Web\\MoneyWords.Web.csproj|solutionrelative:moneywords.web\\models\\amountviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FD5282C2-928D-412E-A937-C8AC510ADEEA}|MoneyWords.Web\\MoneyWords.Web.csproj|c:\\users\\pc user\\source\\repos\\moneywords\\moneywords.web\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{FD5282C2-928D-412E-A937-C8AC510ADEEA}|MoneyWords.Web\\MoneyWords.Web.csproj|solutionrelative:moneywords.web\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F24E2387-F817-48F7-A28C-6CB06337FF7C}|MoneyWords.Core\\MoneyWords.Core.csproj|c:\\users\\pc user\\source\\repos\\moneywords\\moneywords.core\\amounttowordsconverter.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F24E2387-F817-48F7-A28C-6CB06337FF7C}|MoneyWords.Core\\MoneyWords.Core.csproj|solutionrelative:moneywords.core\\amounttowordsconverter.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F24E2387-F817-48F7-A28C-6CB06337FF7C}|MoneyWords.Core\\MoneyWords.Core.csproj|c:\\users\\pc user\\source\\repos\\moneywords\\moneywords.core\\class1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F24E2387-F817-48F7-A28C-6CB06337FF7C}|MoneyWords.Core\\MoneyWords.Core.csproj|solutionrelative:moneywords.core\\class1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F24E2387-F817-48F7-A28C-6CB06337FF7C}|MoneyWords.Core\\MoneyWords.Core.csproj|c:\\users\\pc user\\source\\repos\\moneywords\\moneywords.core\\iamounttowordsconverter.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F24E2387-F817-48F7-A28C-6CB06337FF7C}|MoneyWords.Core\\MoneyWords.Core.csproj|solutionrelative:moneywords.core\\iamounttowordsconverter.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{49A28707-F99D-4105-A6CB-490D10864D00}|MoneyWords.Tests\\MoneyWords.Tests.csproj|c:\\users\\pc user\\source\\repos\\moneywords\\moneywords.tests\\unittest1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{49A28707-F99D-4105-A6CB-490D10864D00}|MoneyWords.Tests\\MoneyWords.Tests.csproj|solutionrelative:moneywords.tests\\unittest1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 1,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\PC User\\source\\repos\\MoneyWords\\MoneyWords.Web\\Program.cs",
+              "RelativeDocumentMoniker": "MoneyWords.Web\\Program.cs",
+              "ToolTip": "C:\\Users\\PC User\\source\\repos\\MoneyWords\\MoneyWords.Web\\Program.cs",
+              "RelativeToolTip": "MoneyWords.Web\\Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABsAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-25T12:41:51.773Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Index.cshtml",
+              "DocumentMoniker": "C:\\Users\\PC User\\source\\repos\\MoneyWords\\MoneyWords.Web\\Views\\Home\\Index.cshtml",
+              "RelativeDocumentMoniker": "MoneyWords.Web\\Views\\Home\\Index.cshtml",
+              "ToolTip": "C:\\Users\\PC User\\source\\repos\\MoneyWords\\MoneyWords.Web\\Views\\Home\\Index.cshtml",
+              "RelativeToolTip": "MoneyWords.Web\\Views\\Home\\Index.cshtml",
+              "ViewState": "AgIAAAkAAAAAAAAAAAAiwBUAAAAyAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-08-25T12:40:17.834Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "_ViewImports.cshtml",
+              "DocumentMoniker": "C:\\Users\\PC User\\source\\repos\\MoneyWords\\MoneyWords.Web\\Views\\_ViewImports.cshtml",
+              "RelativeDocumentMoniker": "MoneyWords.Web\\Views\\_ViewImports.cshtml",
+              "ToolTip": "C:\\Users\\PC User\\source\\repos\\MoneyWords\\MoneyWords.Web\\Views\\_ViewImports.cshtml",
+              "RelativeToolTip": "MoneyWords.Web\\Views\\_ViewImports.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAIAAAAzAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-08-25T12:39:42.219Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "HomeController.cs",
+              "DocumentMoniker": "C:\\Users\\PC User\\source\\repos\\MoneyWords\\MoneyWords.Web\\Controllers\\HomeController.cs",
+              "RelativeDocumentMoniker": "MoneyWords.Web\\Controllers\\HomeController.cs",
+              "ToolTip": "C:\\Users\\PC User\\source\\repos\\MoneyWords\\MoneyWords.Web\\Controllers\\HomeController.cs",
+              "RelativeToolTip": "MoneyWords.Web\\Controllers\\HomeController.cs",
+              "ViewState": "AgIAAAgAAAAAAAAAAAAQwBwAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-25T12:39:24.913Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "AmountViewModel.cs",
+              "DocumentMoniker": "C:\\Users\\PC User\\source\\repos\\MoneyWords\\MoneyWords.Web\\Models\\AmountViewModel.cs",
+              "RelativeDocumentMoniker": "MoneyWords.Web\\Models\\AmountViewModel.cs",
+              "ToolTip": "C:\\Users\\PC User\\source\\repos\\MoneyWords\\MoneyWords.Web\\Models\\AmountViewModel.cs",
+              "RelativeToolTip": "MoneyWords.Web\\Models\\AmountViewModel.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA0AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-25T12:39:03.41Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "AmountToWordsConverter.cs",
+              "DocumentMoniker": "C:\\Users\\PC User\\source\\repos\\MoneyWords\\MoneyWords.Core\\AmountToWordsConverter.cs",
+              "RelativeDocumentMoniker": "MoneyWords.Core\\AmountToWordsConverter.cs",
+              "ToolTip": "C:\\Users\\PC User\\source\\repos\\MoneyWords\\MoneyWords.Core\\AmountToWordsConverter.cs",
+              "RelativeToolTip": "MoneyWords.Core\\AmountToWordsConverter.cs",
+              "ViewState": "AgIAACIAAAAAAAAAAAAUwFAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-25T12:34:23.71Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "IAmountToWordsConverter.cs",
+              "DocumentMoniker": "C:\\Users\\PC User\\source\\repos\\MoneyWords\\MoneyWords.Core\\IAmountToWordsConverter.cs",
+              "RelativeDocumentMoniker": "MoneyWords.Core\\IAmountToWordsConverter.cs",
+              "ToolTip": "C:\\Users\\PC User\\source\\repos\\MoneyWords\\MoneyWords.Core\\IAmountToWordsConverter.cs",
+              "RelativeToolTip": "MoneyWords.Core\\IAmountToWordsConverter.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAYAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-25T12:33:57.818Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "UnitTest1.cs",
+              "DocumentMoniker": "C:\\Users\\PC User\\source\\repos\\MoneyWords\\MoneyWords.Tests\\UnitTest1.cs",
+              "RelativeDocumentMoniker": "MoneyWords.Tests\\UnitTest1.cs",
+              "ToolTip": "C:\\Users\\PC User\\source\\repos\\MoneyWords\\MoneyWords.Tests\\UnitTest1.cs",
+              "RelativeToolTip": "MoneyWords.Tests\\UnitTest1.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAQAAAAOAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-25T11:57:15.341Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "Class1.cs",
+              "DocumentMoniker": "C:\\Users\\PC User\\source\\repos\\MoneyWords\\MoneyWords.Core\\Class1.cs",
+              "RelativeDocumentMoniker": "MoneyWords.Core\\Class1.cs",
+              "ToolTip": "C:\\Users\\PC User\\source\\repos\\MoneyWords\\MoneyWords.Core\\Class1.cs",
+              "RelativeToolTip": "MoneyWords.Core\\Class1.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-25T11:55:19.963Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

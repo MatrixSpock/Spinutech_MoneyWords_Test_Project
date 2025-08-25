@@ -1,0 +1,11 @@
+C:\Users\PC User\source\repos\MoneyWords\MoneyWords.Core\bin\Debug\net8.0\MoneyWords.Core.deps.json
+C:\Users\PC User\source\repos\MoneyWords\MoneyWords.Core\bin\Debug\net8.0\MoneyWords.Core.dll
+C:\Users\PC User\source\repos\MoneyWords\MoneyWords.Core\bin\Debug\net8.0\MoneyWords.Core.pdb
+C:\Users\PC User\source\repos\MoneyWords\MoneyWords.Core\obj\Debug\net8.0\MoneyWords.Core.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\PC User\source\repos\MoneyWords\MoneyWords.Core\obj\Debug\net8.0\MoneyWords.Core.AssemblyInfoInputs.cache
+C:\Users\PC User\source\repos\MoneyWords\MoneyWords.Core\obj\Debug\net8.0\MoneyWords.Core.AssemblyInfo.cs
+C:\Users\PC User\source\repos\MoneyWords\MoneyWords.Core\obj\Debug\net8.0\MoneyWords.Core.csproj.CoreCompileInputs.cache
+C:\Users\PC User\source\repos\MoneyWords\MoneyWords.Core\obj\Debug\net8.0\MoneyWords.Core.dll
+C:\Users\PC User\source\repos\MoneyWords\MoneyWords.Core\obj\Debug\net8.0\refint\MoneyWords.Core.dll
+C:\Users\PC User\source\repos\MoneyWords\MoneyWords.Core\obj\Debug\net8.0\MoneyWords.Core.pdb
+C:\Users\PC User\source\repos\MoneyWords\MoneyWords.Core\obj\Debug\net8.0\ref\MoneyWords.Core.dll
